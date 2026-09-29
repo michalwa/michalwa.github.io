@@ -3,7 +3,16 @@
     font-family: var(--font-serif);
     font-weight: 600;
     font-size: 24pt;
-    margin-bottom: 1em;
+    margin-bottom: 0.5em;
+  }
+
+  h2 {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    font-size: 20pt;
+    border-bottom: var(--theme-border);
+    padding-bottom: 0.2em;
+    margin-bottom: 0.5em;
   }
 
   p,
@@ -85,6 +94,7 @@
 
   img {
     max-width: min(80ch, 100%);
+    margin-block: 1rem;
   }
 
   .footnotes {
